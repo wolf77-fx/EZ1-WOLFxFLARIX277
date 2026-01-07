@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EZ1 | OFFICIAL SYSTEM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="boot-loader">
+        <div class="loader-inner">
+            <h1 id="boot-text">INITIALIZING...</h1>
+            <div class="progress-bar"><div class="progress-fill"></div></div>
+        </div>
+    </div>
+
+    <nav class="system-nav">
+        <div class="nav-container">
+            <div class="brand-side" onclick="switchView('home')">
+                <span class="logo-txt">EZ1</span>
+                <span class="status-indicator">● SYSTEM ACTIVE</span>
+            </div>
+            <div class="menu-links">
+                <a href="javascript:void(0)" onclick="switchView('home')">HOME</a>
+                <a href="javascript:void(0)" onclick="switchView('network')">NETWORKS</a>
+                <a href="javascript:void(0)" onclick="switchView('legal')">LEGAL</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="view-home" class="page active">
+        <div class="hero-section">
+            <h1 class="mega-logo">EZ1</h1>
+            <p class="tagline-txt">ADVANCED MODDING ECOSYSTEM</p>
+            <div class="feature-row" id="feature-row"></div>
+            <button class="prime-btn" onclick="switchView('network')">VIEW CHANNELS</button>
+        </div>
+    </section>
+
+    <section id="view-network" class="page">
+        <div class="container">
+            <div class="page-header">
+                <h2>OFFICIAL <span class="red-tint">NETWORKS</span></h2>
+                <p>Select a node to establish connection.</p>
+            </div>
+            <div class="channel-list" id="channel-mount"></div>
+        </div>
+    </section>
+
+    <section id="view-details" class="page">
+        <div class="container detail-view">
+            <div class="detail-card">
+                <div class="card-header">
+                    <img id="det-logo" src="" alt="CH Logo">
+                    <div class="card-title">
+                        <h1 id="det-name">NAME</h1>
+                        <span id="det-tag" class="tag">TAGLINE</span>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <p id="det-desc"></p>
+                </div>
+                <div class="card-footer">
+                    <a id="det-link" href="" target="_blank" class="prime-btn">ESTABLISH LINK</a>
+                    <button class="sec-btn" onclick="switchView('network')">RETURN TO NETWORKS</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="view-legal" class="page">
+        <div class="container legal-box">
+            <h2>LEGAL PROTOCOLS</h2>
+            <p>By accessing EZ1 terminals, you agree to local compliance laws. EZ1 LIMITED operates for educational and optimization research only.</p>
+            <button class="sec-btn" onclick="switchView('home')">EXIT</button>
+        </div>
+    </section>
+
+    <footer class="system-footer">
+        <div class="footer-wrap">
+            <span>EZ1 LIMITED &copy; 2026</span>
+            <span class="sys-id">NODE_ID: 0077-X</span>
+        </div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="engine.js"></script>
+</body>
+</html>
